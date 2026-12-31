@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: BeatViz
+url: https://beatviz.ai
+category: [music-video-generator]
+why_sota: AI Director chat, one-click or timeline modes for beat-synced music videos.
+models: [unknown]
+modality: [music-video]
+maker_x: beatviz_ai
+status: listed

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: iart-ai/kinetic-typography-skills
+name: kinetic-typography-skills
+what: skill
+summary: "Kinetic typography skills for AI coding agents: turn text into beat-synced, animated type for social, titles, and lyric videos."
+renders_with: [webgl-shaders, manim, remotion]
+kind: [lyric-video, hype-edit, motion-graphics]
+notify_maintainer: false
+license: MIT
+stars_at_listing: 13
+status: listed

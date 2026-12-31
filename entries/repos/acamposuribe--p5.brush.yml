@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: acamposuribe/p5.brush
+name: p5.brush
+what: framework
+summary: Natural brush, hatch and watercolor strokes for p5.js; the painted look of the P(doom) wave.
+renders_with: [p5js, p5-brush]
+works_with_models: [claude-opus-5-5]
+kind: [music-video]
+demo_video: https://x.com/other__reality/status/2102514581684052169
+maintainer_x: acamposuribe
+notify_maintainer: false
+license: MIT
+stars_at_listing: 1056
+status: listed

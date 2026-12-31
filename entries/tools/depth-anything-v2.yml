@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Depth Anything V2
+url: https://github.com/DepthAnything/Depth-Anything-V2
+category: [utility]
+tagline: Open model that estimates a depth map from a single image
+summary: "Monocular depth estimation: one image in, a per-pixel depth map out, for layering, parallax and depth-guided generation."
+demo_video: https://x.com/brudvik/status/2109685404383228023
+open_weights: true
+repo: DepthAnything/Depth-Anything-V2
+status: listed

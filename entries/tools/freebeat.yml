@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Freebeat
+url: https://freebeat.ai
+category: [music-video-generator]
+media:
+  logo: https://wsrv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FPurple211%2Fv4%2F02%2Ff7%2F69%2F02f769ee-fc5f-e19d-dbff-ab2d07ac6f69%2FAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png%2F1024x1024bb.png&cx=96&cy=405&cw=214&ch=214&output=png
+why_sota: "Song-first: paste a music link or upload audio and get a beat-synced music video; has an MCP server."
+models: [seedance-2-5]
+modality: [music-video]
+audio: separate
+demo_video: https://x.com/AIwithJessica/status/2077926938707128467
+maker_x: freebeat_ai
+status: listed

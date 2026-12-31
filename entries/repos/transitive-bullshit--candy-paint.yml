@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: transitive-bullshit/candy-paint
+name: Candy Paint
+what: template
+summary: Music video for a piano cover, rendered note by note from the score.
+works_with_models: [claude-opus-5-5]
+kind: [music-video]
+demo_video: https://x.com/transitive_bs/status/2106223134978498623
+maintainer_x: transitive_bs
+notify_maintainer: false
+license: MIT
+stars_at_listing: 4
+status: listed

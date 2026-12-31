@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: wav2vec 2.0
+url: https://github.com/facebookresearch/fairseq/tree/main/examples/wav2vec
+category: [transcription]
+tagline: Open speech model from Meta, used to align lyrics to a vocal
+summary: Self-supervised speech recognition model; agents use it to force-align a lyric sheet to the vocal stem for word-timed captions.
+demo_video: https://x.com/brudvik/status/2109685404383228023
+open_weights: true
+repo: facebookresearch/fairseq
+status: listed

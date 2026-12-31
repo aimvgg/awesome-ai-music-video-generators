@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: librosa
+slug: librosa
+url: https://librosa.org
+category: [audio-tools]
+media:
+  logo: https://avatars.githubusercontent.com/u/18124827?v=4
+stub: true
+status: listed

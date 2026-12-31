@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: liyupi/ai-promo-video-maker
+name: ai-promo-video-maker
+what: skill
+summary: "Agent skill for product promo films: researches the product, captures real pages, cuts to the music beat, adds AI narration."
+renders_with: [remotion]
+works_with_models: [claude-opus-5-5, claude-fable-5-5]
+kind: [music-video, hype-edit, product-promo]
+demo_video: https://x.com/QingQ77/status/2109519431789646216
+notify_maintainer: false
+license: MIT
+stars_at_listing: 257
+status: listed

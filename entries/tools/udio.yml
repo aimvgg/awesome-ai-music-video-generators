@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Udio
+url: https://www.udio.com
+category: [song-generator]
+tagline: Text and lyrics to full songs with vocals
+summary: Song generator with vocals from text and lyrics; the source of the 2024 P(doom) song credits its original Udio generations.
+open_weights: false
+status: listed

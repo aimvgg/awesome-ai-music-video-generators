@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: openai/whisper
+name: Whisper
+what: toolkit
+summary: Speech recognition; used to time lyrics word by word for lyric and karaoke videos.
+renders_with: [python]
+works_with_models: [claude-opus-5-5]
+kind: [lyric-video]
+demo_video: https://x.com/decentricity/status/2104160915067453562
+notify_maintainer: false
+license: MIT
+stars_at_listing: 110475
+status: listed

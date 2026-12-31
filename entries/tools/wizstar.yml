@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Wizstar
+url: https://wizstar.com
+category: [video-platform]
+summary: Video app that offers Seedance 2.5 credits; used for a celebrity singing parody listed here.
+media:
+  logo: https://pbs.twimg.com/profile_images/2053024193500102656/XexdZLi9_400x400.jpg
+models: [seedance-2-5]
+demo_video: https://x.com/WizstarAI/status/2102724553281785979
+maker_x: WizstarAI
+open_weights: false
+status: listed

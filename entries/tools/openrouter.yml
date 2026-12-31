@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: OpenRouter
+url: https://openrouter.ai
+category: [api-platform]
+tagline: One API key for hundreds of models across providers
+summary: API router that reaches many model providers through one key; agents use it to call video and language models.
+demo_video: https://x.com/brudvik/status/2109685404383228023
+status: listed

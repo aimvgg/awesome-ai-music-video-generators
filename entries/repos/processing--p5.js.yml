@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: processing/p5.js
+name: p5.js
+what: framework
+summary: Creative-coding library for drawing and animation in the browser; agents use it for hand-drawn music videos.
+renders_with: [p5js, canvas]
+works_with_models: [claude-opus-5-5]
+kind: [music-video, motion-graphics]
+demo_video: https://x.com/other__reality/status/2102514581684052169
+notify_maintainer: false
+license: LGPL-2.1
+stars_at_listing: 24121
+status: listed

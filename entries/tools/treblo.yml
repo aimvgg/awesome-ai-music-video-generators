@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Treblo
+url: https://treblo.com
+category: [song-generator]
+summary: Song generator, named in one listed video.
+media:
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/d8/66/c5d866db-bda3-626a-fe4c-499b1dedbd67/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+models: [unknown]
+demo_video: https://x.com/IvySparkleAI/status/2107065771658543294
+open_weights: false
+status: listed

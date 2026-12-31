@@ -1,0 +1,330 @@
+# yaml-language-server: $schema=../schema/taxonomy/models.json
+# Every model a video or tool names, with its maker. kind is video, image, language, music, voice or n/a. The items with replaced_by at the end are retired ids. Each one forwards to replaced_by: write that id instead.
+- id: claude-opus-5-5
+  name: Claude Opus 5.5
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+- id: unknown
+  name: Unknown
+  kind: n/a
+- id: seedance-2-5
+  name: Seedance 2.5
+  org: ByteDance
+  org_url: https://seed.bytedance.com
+  org_logo: https://avatars.githubusercontent.com/u/4158466?s=256&v=4
+  kind: video
+- id: minimax-hailuo-3
+  name: MiniMax Hailuo 3
+  org: MiniMax
+  org_url: https://www.minimax.io
+  org_logo: https://avatars.githubusercontent.com/u/194880281?s=256&v=4
+  kind: video
+- id: claude
+  name: Claude (version not stated)
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+- id: gpt-image-2-5
+  name: GPT Image 2.5
+  org: OpenAI
+  org_url: https://openai.com
+  kind: image
+- id: grok-imagine
+  name: Grok Imagine
+  tool: grok-app
+  org: xAI
+  org_url: https://x.ai
+  kind: video
+- id: midjourney-image
+  name: Midjourney (version not stated)
+  tool: midjourney
+  org: Midjourney
+  org_url: https://www.midjourney.com
+  org_logo: https://avatars.githubusercontent.com/u/61396273?v=4
+  kind: image
+- id: gpt-6-astra
+  name: GPT-6 Astra
+  org: OpenAI
+  org_url: https://openai.com
+  kind: language
+- id: seedance-2-0
+  name: Seedance 2.0
+  org: ByteDance
+  org_url: https://seed.bytedance.com
+  org_logo: https://avatars.githubusercontent.com/u/4158466?s=256&v=4
+  kind: video
+- id: claude-fable-5-5
+  name: Claude Fable 5.5
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+- id: nano-banana-pro
+  name: Nano Banana Pro
+  org: Google
+  org_url: https://www.google.com
+  kind: image
+- id: claude-sonnet-5-5
+  name: Claude Sonnet 5.5
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+- id: muse-wonder
+  name: Muse Wonder
+  org: Meta
+  url: https://research.meta.ai/blog/muse-wonder
+  org_url: https://www.meta.com
+  kind: language
+  released: 2026-10-12
+- id: grok
+  name: Grok (version not stated)
+  org: xAI
+  org_url: https://x.ai
+  kind: language
+- id: minimax-hailuo-3-max
+  name: MiniMax Hailuo 3 Max
+  org: MiniMax
+  org_url: https://www.minimax.io
+  org_logo: https://avatars.githubusercontent.com/u/194880281?s=256&v=4
+  kind: video
+- id: veo
+  name: Veo (version not stated)
+  org: Google
+  org_url: https://www.google.com
+  kind: video
+- id: wan
+  name: Wan (version not stated)
+  org: Alibaba
+  org_url: https://www.alibabagroup.com
+  kind: video
+- id: gpt-image
+  name: GPT Image (version not stated)
+  org: OpenAI
+  org_url: https://openai.com
+  kind: image
+- id: gpt-image-2
+  name: GPT Image 2
+  org: OpenAI
+  org_url: https://openai.com
+  kind: image
+- id: minimax-music-3
+  name: MiniMax Music 3
+  org: MiniMax
+  org_url: https://www.minimax.io
+  org_logo: https://avatars.githubusercontent.com/u/194880281?s=256&v=4
+  kind: music
+- id: nano-banana
+  name: Nano Banana
+  org: Google
+  org_url: https://www.google.com
+  kind: image
+- id: anima
+  name: Anima
+  kind: image
+- id: claude-fable-5-1
+  name: Claude Fable 5.1
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+- id: claude-next
+  name: Claude Next
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+- id: claude-opus-4-1
+  name: Claude Opus 4.1
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+- id: claude-opus-4-6
+  name: Claude Opus 4.6
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+- id: claude-opus-5
+  name: Claude Opus 5
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+- id: eleven-music-2-5
+  name: Eleven Music 2.5
+  org: ElevenLabs
+  org_url: https://elevenlabs.io
+  kind: music
+- id: flux
+  name: FLUX
+  org: Black Forest Labs
+  org_url: https://bfl.ai
+  kind: image
+- id: gpt-4-5
+  name: GPT-4.5
+  org: OpenAI
+  org_url: https://openai.com
+  kind: language
+- id: gpt-6
+  name: GPT-6
+  org: OpenAI
+  org_url: https://openai.com
+  kind: language
+- id: gpt-6-1-sol
+  name: GPT-6.1 Sol
+  org: OpenAI
+  org_url: https://openai.com
+  kind: language
+- id: grok-4-7
+  name: Grok 4.7
+  org: xAI
+  org_url: https://x.ai
+  kind: language
+- id: kling
+  name: Kling (version not stated)
+  tool: kling-app
+  org: Kuaishou
+  org_url: https://www.kuaishou.com
+  kind: video
+- id: kling-4-0
+  name: Kling 4.0
+  org: Kuaishou
+  org_url: https://www.kuaishou.com
+  kind: video
+- id: kling-4-0-flash
+  name: Kling 4.0 Flash
+  org: Kuaishou
+  org_url: https://www.kuaishou.com
+  kind: video
+- id: midjourney-video
+  name: Midjourney Video
+  org: Midjourney
+  org_url: https://www.midjourney.com
+  org_logo: https://avatars.githubusercontent.com/u/61396273?v=4
+  kind: video
+- id: nano-banana-2-1
+  name: Nano Banana 2.1
+  org: Google
+  org_url: https://www.google.com
+  kind: image
+- id: qwen-3-8-27b
+  name: Qwen 3.8 27B
+  org: Alibaba
+  org_url: https://www.alibabagroup.com
+  kind: language
+- id: qwen-image-2-1
+  name: Qwen Image 2.1
+  org: Alibaba
+  org_url: https://www.alibabagroup.com
+  kind: image
+- id: sd-turbo
+  name: SD-Turbo
+  org: Stability AI
+  org_url: https://stability.ai
+  kind: image
+- id: seedance
+  name: Seedance (version not stated)
+  org: ByteDance
+  org_url: https://seed.bytedance.com
+  org_logo: https://avatars.githubusercontent.com/u/4158466?s=256&v=4
+  kind: video
+- id: seedream
+  name: Seedream (version not stated)
+  org: ByteDance
+  org_url: https://seed.bytedance.com
+  org_logo: https://avatars.githubusercontent.com/u/4158466?s=256&v=4
+  kind: image
+- id: soulx-singer
+  name: SoulX-Singer
+  org: Soul AI Lab
+  org_url: https://github.com/Soul-AILab
+  kind: voice
+- id: ace-step-1-5
+  name: ACE-Step 1.5
+  org: ACE Studio and StepFun
+  org_url: https://acestudio.ai
+  kind: music
+- id: lyria-3
+  name: Lyria 3
+  org: Google DeepMind
+  org_url: https://deepmind.google
+  kind: music
+- id: rvc
+  name: RVC
+  org: RVC-Project
+  org_url: https://github.com/RVC-Project
+  kind: voice
+- id: suno-v6
+  name: Suno v6
+  org: Suno
+  org_url: https://suno.com
+  kind: music
+- id: vocaloid
+  name: VOCALOID
+  org: Yamaha
+  org_url: https://www.yamaha.com
+  kind: voice
+- id: yue2
+  name: YuE2
+  org: M-A-P
+  org_url: https://github.com/multimodal-art-projection
+  kind: music
+- id: claude-haiku-4-5
+  name: Claude Haiku 4.5
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+  released: 2025-10-15
+- id: claude-opus-3
+  name: Claude Opus 3
+  org: Anthropic
+  org_url: https://www.anthropic.com
+  logo: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/61/16/17611640-2794-c166-d5d9-30a0ee2066c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png
+  kind: language
+  released: 2024-03-04
+- id: midjourney-v8-2
+  name: Midjourney V8.2
+  org: Midjourney
+  org_url: https://www.midjourney.com
+  org_logo: https://avatars.githubusercontent.com/u/61396273?v=4
+  kind: image
+- id: suno-v4
+  name: Suno v4
+  org: Suno
+  org_url: https://suno.com
+  kind: music
+  released: 2024-11-19
+- id: suno-v5
+  name: Suno v5
+  org: Suno
+  org_url: https://suno.com
+  kind: music
+  released: 2025-09-23
+- id: suno-v5-5
+  name: Suno v5.5
+  org: Suno
+  org_url: https://suno.com
+  kind: music
+  released: 2026-03-26
+- id: sync-2-pro
+  name: sync-2-pro
+  org: sync.
+  org_url: https://sync.so
+  kind: video
+- id: wan-3-0
+  name: Wan 3.0
+  org: Alibaba
+  org_url: https://www.alibabagroup.com
+  kind: video
+- id: kling-mcp
+  replaced_by: kling
+- id: minimax-h3-max
+  replaced_by: minimax-hailuo-3-max
+- id: undisclosed
+  replaced_by: unknown

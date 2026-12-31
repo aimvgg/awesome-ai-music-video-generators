@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: librosa/librosa
+name: librosa
+what: toolkit
+summary: "Python audio analysis: beat, onset and tempo detection for beat-synced cuts."
+renders_with: [python]
+kind: [music-video, hype-edit]
+demo_video: https://x.com/0xCodez/status/2103970154967355781
+maintainer_x: LibrosaPackage
+notify_maintainer: false
+license: ISC
+stars_at_listing: 8676
+status: listed

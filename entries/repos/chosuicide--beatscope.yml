@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: chosuicide/beatscope
+name: beatscope
+what: framework
+summary: Local music analysis and deterministic video tooling for creators and coding agents.
+renders_with: [svg]
+kind: [music-video]
+demo_video: https://x.com/chornicsucide/status/2108121880288788486
+notify_maintainer: false
+license: MIT
+stars_at_listing: 83
+status: listed

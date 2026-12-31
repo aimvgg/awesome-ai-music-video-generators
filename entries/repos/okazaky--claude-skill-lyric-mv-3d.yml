@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: okazaky/claude-skill-lyric-mv-3d
+name: claude-skill-lyric-mv-3d
+what: skill
+summary: Line-engraved 3D lyric videos; one deterministic frame per timestamp at 60 fps.
+renders_with: [threejs]
+kind: [music-video, lyric-video, 3d-scene]
+demo_video: https://x.com/okazaky/status/2107826563786084783
+maintainer_x: okazaky
+notify_maintainer: false
+license: MIT
+stars_at_listing: 1
+status: listed

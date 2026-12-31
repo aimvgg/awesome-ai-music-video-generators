@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: invideo
+url: https://invideo.io
+category: [video-platform]
+why_sota: Video editor with hosted generation models.
+models: [minimax-hailuo-3, nano-banana-2-1]
+modality: [text-to-video, editing]
+demo_video: https://x.com/CaptainHaHaa/status/2084310411063816453
+maker_x: invideoOfficial
+status: listed

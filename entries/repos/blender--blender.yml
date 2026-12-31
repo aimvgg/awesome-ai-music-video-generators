@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: blender/blender
+name: Blender
+what: engine
+summary: Open-source 3D suite; agents drive it with Python (or a Blender MCP) for 3D music videos.
+renders_with: [blender-python]
+works_with_models: [claude-opus-5-5]
+kind: [3d-scene, music-video]
+demo_video: https://x.com/tetsuoai/status/2108694357247480087
+notify_maintainer: false
+license: NOASSERTION
+stars_at_listing: 20890
+status: listed

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: TopView
+url: https://www.topview.ai
+category: [video-platform]
+why_sota: Video generation with an MCP (Wan and others) that coding agents call.
+models: [gpt-image-2-5, wan, seedance-2-5]
+modality: [text-to-video, image-to-video]
+demo_video: https://x.com/aiehon_aya/status/2104405751938924830
+maker_x: TopviewAIhq
+status: listed

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: fal
+url: https://fal.ai
+category: [api-platform]
+why_sota: API platform for image, video and audio models; agents call it for generated shots.
+models: [seedance-2-5, minimax-hailuo-3]
+modality: [text-to-video, image-to-video]
+api: true
+demo_video: https://x.com/donaldjewkes/status/2102801274173587569
+maker_x: fal
+status: listed

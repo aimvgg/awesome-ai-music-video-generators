@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: AbubakrChan/product-launch-motion
+name: product-launch-motion
+what: skill
+summary: Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every...
+renders_with: [hyperframes, webgl-shaders]
+works_with_models: [claude-opus-5-5]
+kind: [hype-edit, motion-graphics, product-promo]
+demo_video: https://x.com/N01ennn/status/2108182955671580771
+maintainer_x: Muhamma77800831
+notify_maintainer: false
+license: MIT
+stars_at_listing: 246
+status: listed

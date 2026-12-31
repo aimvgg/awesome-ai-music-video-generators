@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: lintsinghua/paint-mv-skills
+name: paint-mv-skills
+what: skill
+summary: Agent skills that turn a song and its lyrics into a hand-painted watercolour music video (p5.brush + headless Chrome + ffmpeg)...
+renders_with: [p5js]
+kind: [music-video, lyric-video]
+notify_maintainer: false
+license: NOASSERTION
+stars_at_listing: 35
+status: listed

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: LYRC
+url: https://lyrc.studio
+category: [music-video-generator]
+why_sota: Transcribes lyrics, detects beat cuts and builds an editable lyric video; has an MCP server.
+models: [unknown]
+modality: [music-video, editing]
+status: listed

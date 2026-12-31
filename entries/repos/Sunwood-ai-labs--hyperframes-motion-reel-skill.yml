@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: Sunwood-ai-labs/hyperframes-motion-reel-skill
+name: hyperframes-motion-reel-skill
+what: skill
+summary: "Claude Code skill for showreel-grade, beat-synced motion graphics with HyperFrames (HTML + GSAP + SVG + Canvas, Apache-2.0): 120 BPM /..."
+renders_with: [hyperframes, svg, remotion]
+kind: [hype-edit, motion-graphics]
+demo_video: https://x.com/N01ennn/status/2108182955671580771
+notify_maintainer: false
+license: MIT
+stars_at_listing: 127
+status: listed

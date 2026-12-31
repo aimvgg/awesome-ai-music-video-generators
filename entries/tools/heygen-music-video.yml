@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: HeyGen AI Music Video Generator
+title_name: HeyGen
+url: https://www.heygen.com/tool/ai-music-video-generator
+category: [music-video-generator]
+why_sota: One consistent performer with phoneme-level lip-synced singing across a whole track.
+models: [unknown]
+modality: [music-video, avatar]
+maker_x: HeyGen
+status: listed

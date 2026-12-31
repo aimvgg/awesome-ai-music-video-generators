@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: SkyeShark/eidoverse-video
+name: eidoverse-video
+what: framework
+summary: "Video-production toolkit for AI agents: Deno + WebGPU + three.js/TSL render engine with VRM character locomotion, simulations, effects..."
+renders_with: [threejs, webgl-shaders]
+kind: [lyric-video, motion-graphics]
+demo_video: https://x.com/SkyeSharkie/status/2108504688438231131
+maintainer_x: SkyeSharkie
+notify_maintainer: false
+license: AGPL-3.0
+stars_at_listing: 109
+status: listed

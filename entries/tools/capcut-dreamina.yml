@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Dreamina (CapCut)
+url: https://dreamina.capcut.com
+category: [video-model]
+why_sota: ByteDance app for Seedance video generation.
+models: [grok-imagine, seedance-2-5]
+modality: [text-to-video, image-to-video]
+demo_video: https://x.com/DBug0o/status/2108784330222850396
+maker_x: dreamina_ai
+status: listed

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: vidIQ
+url: https://vidiq.com
+category: [artist-tools]
+media:
+  logo: https://pbs.twimg.com/profile_images/2020168293727047680/MUGPJ83O_400x400.jpg
+why_sota: YouTube tools; named as a helper, role unclear.
+models: [unknown]
+modality: [editing]
+demo_video: https://x.com/theSiliconSiren/status/2107933762482798764
+maker_x: vidIQ
+status: listed

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Flova
+url: https://www.flova.ai
+category: [music-video-generator]
+why_sota: Agent skills for anime music videos.
+models: [seedance-2-5, nano-banana]
+modality: [text-to-video, music-video]
+demo_video: https://x.com/Chaemate_/status/2103333680806760472
+status: listed

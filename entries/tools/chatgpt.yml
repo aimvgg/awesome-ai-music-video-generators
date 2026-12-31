@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: ChatGPT
+url: https://chatgpt.com
+category: [assistant]
+why_sota: Used for character sheets (image generation).
+models: [unknown]
+modality: [image-to-video]
+demo_video: https://x.com/ai6vyy/status/2103415770973958400
+maker_x: ChatGPTapp
+status: listed

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: chuspeeism/code-video-director
+name: code-video-director
+what: skill
+summary: Skill that directs Codex or Claude Code to make presentable videos in code, including music videos.
+kind: [music-video, explainer, product-promo]
+notify_maintainer: false
+license: MIT
+stars_at_listing: 22
+status: listed

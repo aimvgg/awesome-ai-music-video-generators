@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: bestagentkits/motion-video-skill
+name: motion-video-skill
+what: skill
+summary: Agent skill that produces beat-synced 1080p motion-graphic videos in HyperFrames (HTML + GSAP) with an AI voice-over, karaoke captions...
+renders_with: [hyperframes]
+kind: [hype-edit, lyric-video, motion-graphics]
+maintainer_x: BestAgentKits
+notify_maintainer: false
+license: MIT
+stars_at_listing: 119
+status: listed

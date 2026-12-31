@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Suno
+url: https://suno.com
+category: [song-generator]
+summary: Text and lyrics to full songs with vocals; the default song source for AI music videos.
+models: [suno-v6]
+demo_video: https://x.com/anabology/status/2103534482930491441
+maker_x: suno
+open_weights: false
+status: listed

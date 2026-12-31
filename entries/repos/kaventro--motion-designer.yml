@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: kaventro/motion-designer
+name: motion-designer
+what: skill
+summary: "Launch designers for your app, made in Claude Code: the real UI, cut to music on the beat, rendered on your machine."
+renders_with: [hyperframes]
+kind: [hype-edit, motion-graphics]
+demo_video: https://x.com/rammcodes/status/2107769546732130501
+notify_maintainer: false
+license: MIT
+stars_at_listing: 96
+status: listed

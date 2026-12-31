@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Adobe Photoshop
+slug: photoshop
+url: https://www.adobe.com/products/photoshop.html
+category: [editing]
+stub: true
+status: listed

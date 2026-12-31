@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: TapNow
+url: https://tapnow.ai
+category: [video-platform]
+why_sota: Node canvas for chaining image and video models (MiniMax H3 and others).
+models: [minimax-hailuo-3, seedream, nano-banana, seedance-2-0]
+modality: [text-to-video, image-to-video]
+demo_video: https://x.com/aymducking/status/2104119156958216432
+maker_x: TapNow_AI
+status: listed

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Grok Imagine (Grok app)
+url: https://grok.com
+category: [video-model]
+why_sota: Grok Imagine video with native audio inside the Grok app.
+models: [grok-imagine]
+modality: [text-to-video, image-to-video]
+audio: native
+demo_video: https://x.com/AirBuddDwyer/status/2095600728093970661
+maker_x: grok
+status: listed

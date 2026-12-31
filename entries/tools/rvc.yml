@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: RVC (Retrieval-based Voice Conversion)
+url: https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI
+category: [voice-conversion]
+summary: Open voice conversion; turns a sung guide into another voice.
+models: [rvc]
+demo_video: https://x.com/AirBuddDwyer/status/2100425158490021971
+open_weights: true
+repo: RVC-Project/Retrieval-based-Voice-Conversion-WebUI
+status: listed

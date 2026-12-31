@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIMV tool entry",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "const": "tool"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "category": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        {
+          "minItems": 1,
+          "maxItems": 3,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          }
+        }
+      ]
+    },
+    "tagline": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "summary": {
+      "type": "string"
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "outputs": {
+      "type": "object",
+      "properties": {
+        "max_length": {
+          "type": "string"
+        },
+        "resolution": {
+          "type": "string"
+        },
+        "aspects": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "powered_by": {
+      "type": "string"
+    },
+    "pricing": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "model": {
+              "type": "string",
+              "enum": [
+                "free",
+                "freemium",
+                "paid",
+                "open-weights"
+              ]
+            },
+            "free_tier": {
+              "type": "string"
+            },
+            "from": {
+              "type": "string"
+            },
+            "pricing_url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "checked": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "model"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "access": {
+      "type": "object",
+      "properties": {
+        "web": {
+          "type": "boolean"
+        },
+        "api": {
+          "type": "string"
+        },
+        "mcp": {
+          "type": "string"
+        },
+        "cli": {
+          "type": "string"
+        },
+        "skill": {
+          "type": "string"
+        },
+        "open_weights": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "web",
+          "ios",
+          "android",
+          "mac",
+          "windows",
+          "linux"
+        ]
+      }
+    },
+    "launched": {
+      "type": "string"
+    },
+    "makers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "x": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_]{1,15}$"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "links": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "logo": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uri"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "treatment": {
+                  "type": "string",
+                  "enum": [
+                    "float",
+                    "chip",
+                    "keep"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        },
+        "screenshots": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "demo_video": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    },
+    "why_sota": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "affiliation": {
+      "type": "string"
+    },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      }
+    },
+    "modality": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "max_length_s": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+        },
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "max_resolution": {
+      "type": "string"
+    },
+    "audio": {
+      "type": "string",
+      "enum": [
+        "none",
+        "native",
+        "separate"
+      ]
+    },
+    "price_from_usd_month": {
+      "type": [
+        "number",
+        "string"
+      ]
+    },
+    "api": {
+      "type": [
+        "boolean",
+        "string"
+      ]
+    },
+    "gallery_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "demo_video": {
+      "type": "string",
+      "format": "uri"
+    },
+    "maker_x": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_]{1,15}$"
+    },
+    "open_weights": {
+      "type": "boolean"
+    },
+    "repo": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+\\/[A-Za-z0-9_.-]+$"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "stub": {
+      "type": "boolean"
+    },
+    "submitted_by": {
+      "type": "string"
+    },
+    "added": {
+      "type": "string"
+    },
+    "status": {
+      "default": "listed",
+      "type": "string",
+      "enum": [
+        "listed",
+        "sota-pick",
+        "earlier-sota",
+        "removed"
+      ]
+    }
+  },
+  "required": [
+    "type",
+    "name",
+    "category"
+  ],
+  "additionalProperties": false
+}

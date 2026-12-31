@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: Dwite/launch-film
+name: launch-film
+what: skill
+summary: "Claude Code skill: Apple-style product launch films rendered frame by frame in code, cut to a beat-locked score with voiceover and sound"
+works_with_models: [claude-opus-5-5]
+kind: [hype-edit, motion-graphics, product-promo]
+maintainer_x: SmartFoxDev
+notify_maintainer: false
+license: MIT
+stars_at_listing: 1
+status: listed

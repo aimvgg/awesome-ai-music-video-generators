@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../schema/taxonomy/methods.json
+# How the picture was made: made_with.method.
+- id: code-rendered
+  name: Code rendered
+  summary: A model writes the animation as code (canvas, three.js, Remotion, Blender Python...) and a renderer turns it into frames.
+- id: generative
+  name: Generative
+  summary: A video model or a hosted generator makes the pixels.
+- id: hybrid
+  name: Hybrid
+  summary: Code-rendered and generated footage in the same video (for example generated shots cut, composited or lyric-timed in code).

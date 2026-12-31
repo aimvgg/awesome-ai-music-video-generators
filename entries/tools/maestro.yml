@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Maestro
+slug: maestro
+url: https://github.com/Blizaine/Maestro
+category: [other]
+media:
+  logo: https://assets.pinokio.co/icons/4875/1788497476485-fnugwva3c2e.png
+stub: true
+status: listed

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: TopMediai
+url: https://www.topmediai.com
+category: [video-platform]
+why_sota: Hosts Seedance 2.0 among other tools.
+models: [seedance-2-0]
+modality: [text-to-video]
+demo_video: https://x.com/CaliraVal/status/2099725385571389852
+maker_x: TopMediai
+status: listed

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Higgsfield
+url: https://higgsfield.ai
+category: [video-platform]
+why_sota: Hosts frontier video models (Seedance and others) in one app.
+models:
+  - seedance-2-0
+  - seedance-2-5
+  - minimax-hailuo-3
+  - wan
+  - gpt-image-2-5
+  - eleven-music-2-5
+  - nano-banana-pro
+  - gpt-image
+modality: [text-to-video, image-to-video, editing]
+demo_video: https://x.com/tkz_aiart/status/2081340443070189690
+maker_x: higgsfield
+status: listed

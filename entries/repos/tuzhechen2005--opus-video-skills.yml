@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: tuzhechen2005/opus-video-skills
+name: opus-video-skills
+what: skill
+summary: "Two skills: painted-animation (watercolor, beat cuts, karaoke) and kinetic-reel. All images and music generated in code. License..."
+renders_with: [p5js, threejs]
+works_with_models: [claude-opus-5-5]
+kind: [music-video, lyric-video]
+demo_video: https://x.com/socialwithaayan/status/2105271130215064056
+notify_maintainer: false
+license: NOASSERTION
+stars_at_listing: 177
+status: listed

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: receptron/jinglescript
+name: JingleScript
+what: toolkit
+summary: JSON score language an LLM writes, rendered to audio plus a timing map for syncing animation; MCP included.
+works_with_models: [claude-opus-5-5, gpt-6-astra]
+kind: [music-video]
+demo_video: https://x.com/snakajima/status/2109863248552206567
+maintainer_x: snakajima
+notify_maintainer: false
+license: MIT
+stars_at_listing: 2
+status: listed

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Eleven Music (ElevenLabs)
+url: https://elevenlabs.io/music
+category: [song-generator]
+summary: Song generation from ElevenLabs, also used for voices and sound effects.
+models: [eleven-music-2-5]
+demo_video: https://x.com/johnknopf/status/2103698854399099057
+open_weights: false
+status: listed

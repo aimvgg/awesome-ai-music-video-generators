@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Revid
+url: https://www.revid.ai/tools/ai-music-video-generator
+category: [music-video-generator]
+why_sota: Takes a Suno or Spotify link; word-level animated lyric captions; has an MCP server.
+models: [unknown]
+modality: [music-video]
+maker_x: revid_ai
+status: listed

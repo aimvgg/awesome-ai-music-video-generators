@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: blixvip/easyedit
+name: easyedit
+what: skill
+summary: "Type a movie name and get a fan edit: a captioned speech cut, then a montage cut to the beat."
+renders_with: [hyperframes, svg]
+kind: [hype-edit, footage-edit]
+demo_video: https://x.com/QingQ77/status/2104069521061683485
+maintainer_x: waselyyy
+notify_maintainer: false
+license: MIT
+stars_at_listing: 157
+status: listed

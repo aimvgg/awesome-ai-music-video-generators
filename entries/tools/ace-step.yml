@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: ACE-Step
+url: https://github.com/ace-step/ACE-Step
+category: [song-generator]
+summary: Open music generation foundation model.
+models: [ace-step-1-5]
+demo_video: https://x.com/elliotarledge/status/2104096029847277687
+open_weights: true
+repo: ace-step/ACE-Step
+status: listed

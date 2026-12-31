@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: JohnHeibel/ClaudeAnimationBase
+name: ClaudeAnimationBase
+what: template
+summary: "Starter kit from the PDoomVideo learnings: Clawd with 31 emotions, ANIMATION_GUIDE.md, contact-sheet self-checks. MIT."
+renders_with: [p5js]
+works_with_models: [claude-opus-5-5, claude-sonnet-5-5]
+kind: [music-video]
+demo_video: https://x.com/LLMJunky/status/2104659862663618566
+maintainer_x: other__reality
+notify_maintainer: false
+license: MIT
+stars_at_listing: 1112
+status: listed

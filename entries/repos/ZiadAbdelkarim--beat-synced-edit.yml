@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: ZiadAbdelkarim/beat-synced-edit
+name: beat-synced-edit
+what: skill
+summary: "Automatic beat-synced video editing: feed it a song and raw footage, it analyzes beats, energy, and scenes, then cuts a ready-to-post..."
+kind: [hype-edit, footage-edit]
+notify_maintainer: false
+license: MIT
+stars_at_listing: 13
+status: listed

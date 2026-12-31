@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Magnific
+url: https://magnific.ai
+category: [image-generator]
+why_sota: Upscaling and generation, with an MCP that agents use for images and video.
+models: [gpt-image-2-5, wan, minimax-hailuo-3, midjourney-image, nano-banana-pro]
+modality: [image-to-video]
+api: true
+demo_video: https://x.com/aiehon_aya/status/2104405751938924830
+maker_x: Magnific_AI
+status: listed

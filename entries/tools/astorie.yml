@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Astorie
+url: https://astorie.ai
+category: [video-platform]
+why_sota: Hosts Seedance 2.5.
+models: [seedance-2-5]
+modality: [text-to-video, image-to-video]
+demo_video: https://x.com/ZaraIrahh/status/2084992037313507340
+maker_x: astorie_ai
+status: listed

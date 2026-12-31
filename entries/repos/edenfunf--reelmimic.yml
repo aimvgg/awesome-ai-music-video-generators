@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: edenfunf/reelmimic
+name: reelmimic
+what: framework
+summary: Give it a reference video; it decomposes rhythm, shots and color, then makes a new video in that style.
+renders_with: [hyperframes]
+kind: [music-video]
+demo_video: https://x.com/Edenfanf/status/2104649149878800738
+maintainer_x: Edenfanf
+notify_maintainer: false
+license: MIT
+stars_at_listing: 2804
+status: listed

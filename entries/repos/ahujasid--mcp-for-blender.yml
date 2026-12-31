@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: ahujasid/mcp-for-blender
+name: BlenderMCP
+what: mcp
+summary: MCP server and Blender addon that let an LLM build and render 3D scenes in Blender.
+renders_with: [blender-python]
+works_with_models: [claude-opus-5-5]
+kind: [music-video]
+demo_video: https://x.com/kloss_xyz/status/2107696042053431360
+maintainer_x: sidahuj
+notify_maintainer: false
+stars_at_listing: 30751
+status: listed

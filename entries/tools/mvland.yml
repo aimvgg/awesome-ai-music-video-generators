@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: MVLAND
+url: https://mvland.ai
+category: [music-video-generator]
+why_sota: Music-to-video studio with a Studio Mode timeline.
+models: [unknown]
+modality: [music-video]
+audio: separate
+demo_video: https://x.com/nadiaai530/status/2105904751284265183
+maker_x: MVLAND_AI
+status: listed

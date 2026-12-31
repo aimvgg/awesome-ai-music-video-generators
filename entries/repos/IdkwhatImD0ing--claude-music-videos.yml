@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: IdkwhatImD0ing/claude-music-videos
+name: claude-music-videos
+what: template
+summary: "Two music videos made with Claude in Claude Code, every frame from code: a Blender tabletop P(doom) and a League montage."
+renders_with: [blender-python]
+works_with_models: [claude-opus-5-5]
+kind: [music-video, hype-edit]
+notify_maintainer: false
+license: MIT
+stars_at_listing: 16
+status: listed

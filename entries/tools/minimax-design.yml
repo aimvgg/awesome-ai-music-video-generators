@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: MiniMax Design (MiniMax Agent)
+url: https://agent.minimax.io
+category: [music-video-generator]
+why_sota: Agent with a music-video-subtitle skill that drives MiniMax H3.
+models: [minimax-hailuo-3]
+modality: [music-video]
+demo_video: https://x.com/AI_GIRL_DESIGN/status/2089834728773874151
+maker_x: MiniMax_AI
+status: listed

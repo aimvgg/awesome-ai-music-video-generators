@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: makevoid/motion-graphics-music-video-skill
+name: motion-graphics-music-video-skill
+what: skill
+summary: "Hybrid: characters from GPT image, animated with MiniMax H3 on greenscreen via fal.ai, composed with p5.js. About $30 of fal.ai credits..."
+renders_with: [p5js]
+works_with_models: [claude-opus-5-5]
+kind: [music-video, motion-graphics]
+demo_video: https://x.com/makevoid/status/2103945695803924943
+maintainer_x: makevoid
+notify_maintainer: false
+license: MIT
+stars_at_listing: 153
+status: listed

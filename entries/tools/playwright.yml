@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Playwright
+slug: playwright
+url: https://playwright.dev
+category: [utility]
+stub: true
+status: listed

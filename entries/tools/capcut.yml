@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: CapCut
+slug: capcut
+url: https://www.capcut.com
+category: [editing]
+stub: true
+status: listed

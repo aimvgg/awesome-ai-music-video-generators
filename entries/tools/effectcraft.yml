@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: EffectCraft (ArtCraft)
+url: https://getartcraft.com
+category: [editing]
+why_sota: After Effects style compositor that an agent can drive over MCP.
+models: [unknown]
+modality: [editing]
+demo_video: https://x.com/wtry1102/status/2107126498557858173
+status: listed

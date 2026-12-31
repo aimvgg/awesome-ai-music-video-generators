@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Kling AI
+url: https://klingai.com
+category: [video-model]
+why_sota: Kling video models, with an MCP (Elements) that agents call.
+models: [kling]
+modality: [text-to-video, image-to-video]
+demo_video: https://x.com/OxBairan/status/2097997532337176803
+maker_x: Kling_ai
+status: listed

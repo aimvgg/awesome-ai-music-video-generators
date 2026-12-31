@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: q2522879285-source/code-music-video-skill
+name: code-music-video-skill
+what: skill
+summary: "A portable Agent Skill for deterministic, music-driven code videos: workflow, timeline validation and renderer adapters."
+kind: [music-video]
+notify_maintainer: false
+license: MIT
+stars_at_listing: 0
+status: listed

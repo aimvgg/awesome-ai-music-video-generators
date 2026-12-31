@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: SoulX-Singer
+url: https://github.com/Soul-AILab/SoulX-Singer
+category: [singing-voice]
+summary: Open zero-shot singing voice synthesis.
+models: [soulx-singer]
+demo_video: https://x.com/anshuc/status/2106131543752122774
+open_weights: true
+repo: Soul-AILab/SoulX-Singer
+status: listed

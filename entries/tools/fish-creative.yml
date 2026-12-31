@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Fish Creative
+url: https://fish.audio/app/image-video/
+category: [video-platform]
+why_sota: Hosts Seedance 2.5.
+models: [seedance-2-5]
+modality: [text-to-video]
+demo_video: https://x.com/sophiaparkerr_/status/2103511541957959969
+maker_x: FishCreativeHQ
+status: listed

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: IMA Studio
+slug: ima-studio
+url: https://www.imastudio.com
+category: [music-video-generator]
+stub: true
+status: listed
