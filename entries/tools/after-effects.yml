@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Adobe After Effects
+slug: after-effects
+url: https://www.adobe.com/products/aftereffects.html
+category: [editing]
+stub: true
+status: listed

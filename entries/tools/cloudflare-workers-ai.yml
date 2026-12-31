@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Cloudflare Workers AI
+url: https://developers.cloudflare.com/workers-ai/
+category: [api-platform]
+why_sota: Serverless model inference used inside an agent pipeline.
+models: [nano-banana-pro, seedance-2-5]
+modality: [text-to-video]
+api: true
+demo_video: https://x.com/qiqing/status/2104241160487338005
+status: listed

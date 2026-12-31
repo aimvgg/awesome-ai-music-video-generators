@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: PixAI
+url: https://pixai.art
+category: [image-generator]
+why_sota: Anime image generation used for character frames.
+models: [minimax-hailuo-3]
+modality: [image-to-video]
+demo_video: https://x.com/manaimovie/status/2084645862811312250
+status: listed

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: Comfy-Org/ComfyUI
+name: ComfyUI
+what: engine
+summary: Node-graph runner for local image and video models; used for local MiniMax H3 music video pipelines.
+works_with_models: [claude-opus-5-5]
+kind: [music-video]
+demo_video: https://x.com/alexfredo87/status/2086509099550736632
+maintainer_x: ComfyUI
+notify_maintainer: false
+license: GPL-3.0
+stars_at_listing: 137374
+status: listed

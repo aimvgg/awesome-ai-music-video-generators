@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: GarageBand
+slug: garageband
+url: https://www.apple.com/mac/garageband/
+category: [audio-tools]
+stub: true
+status: listed

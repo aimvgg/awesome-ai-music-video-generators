@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: neelnanda-io/dont-go-quiet-on-me
+name: Don't Go Quiet On Me
+what: template
+summary: Song and hand-drawn-in-code music video about the history of mech interp, with the skills used.
+works_with_models: [claude-opus-5-5]
+kind: [music-video]
+demo_video: https://x.com/NeelNanda5/status/2106797715825086605
+maintainer_x: NeelNanda5
+notify_maintainer: false
+license: NOASSERTION
+stars_at_listing: 8
+status: listed

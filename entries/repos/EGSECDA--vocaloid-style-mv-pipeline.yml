@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: EGSECDA/vocaloid-style-mv-pipeline
+name: vocaloid-style-mv-pipeline
+what: skill
+summary: "Production pipeline and Claude Code skill for Vocaloid-style hand-drawn (手書き) lyric music videos: deterministic Canvas2D/WebGL2..."
+renders_with: [webgl-shaders, canvas]
+kind: [music-video, lyric-video, motion-graphics]
+demo_video: https://x.com/0xal0ke/status/2109353084040179890
+notify_maintainer: false
+license: MIT
+stars_at_listing: 121
+status: listed

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Picsart AI Video
+title_name: Picsart
+url: https://picsart.com
+category: [video-platform]
+summary: Picsart video generation; a listed video names it as the render engine (Seedance 2.5).
+models: [seedance-2-5]
+demo_video: https://x.com/shmidtqq/status/2105309482704089496
+maker_x: Picsart
+open_weights: false
+status: listed

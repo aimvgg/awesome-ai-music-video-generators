@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: AZ8
+url: https://az8.art
+category: [video-platform]
+media:
+  logo: https://pbs.twimg.com/profile_images/2054949135099527169/pxQ6otXn_400x400.jpg
+why_sota: Generation CLI an agent can drive.
+models: [unknown]
+modality: [text-to-video, image-to-video]
+demo_video: https://x.com/ai6vyy/status/2103415770973958400
+maker_x: AZ8official_JP
+status: listed

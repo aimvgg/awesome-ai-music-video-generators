@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: ACE Studio
+slug: ace-studio
+url: https://acestudio.ai
+category: [voice]
+stub: true
+status: listed

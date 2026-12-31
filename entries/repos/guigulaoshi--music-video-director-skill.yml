@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: guigulaoshi/music-video-director-skill
+name: music-video-director-skill
+what: skill
+summary: "AI music video director skill: turns music + raw footage into an edited MV with beat sync, lyric imagery matching, and shot grammar"
+kind: [music-video, hype-edit, footage-edit]
+maintainer_x: guigulaoshi
+notify_maintainer: false
+license: MIT
+stars_at_listing: 57
+status: listed

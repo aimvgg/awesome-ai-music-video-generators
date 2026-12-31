@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: mortenbrudvik/always-allow
+name: Always Allow
+what: template
+summary: "Source and ledger for the Always Allow music video: Claude Code driving Midjourney, Seedance and Remotion on a librosa beat grid."
+renders_with: [remotion]
+works_with_models: [claude]
+kind: [music-video]
+demo_video: https://x.com/brudvik/status/2109685404383228023
+maintainer_x: brudvik
+notify_maintainer: false
+license: MIT
+stars_at_listing: 6
+status: listed

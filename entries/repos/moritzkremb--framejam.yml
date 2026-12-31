@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: moritzkremb/framejam
+name: framejam
+what: skill
+summary: "Make videos with your coding agent: pick a style, then point at the frame and say what to change. Works with Hyperframes, Remotion or..."
+renders_with: [hyperframes, remotion, motion-canvas]
+works_with_models: [claude-opus-5-5]
+kind: [music-video, explainer]
+demo_video: https://x.com/moritzkremb/status/2109001646181081382
+maintainer_x: moritzkremb
+notify_maintainer: false
+license: MIT
+stars_at_listing: 41
+status: listed

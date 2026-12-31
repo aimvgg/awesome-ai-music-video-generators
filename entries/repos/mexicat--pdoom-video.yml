@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: mexicat/pdoom-video
+name: pdoom-video
+what: template
+summary: "Word-synced maximalist typography for \"I'm Upping My P(doom)\"; every frame is a function of song time. Not a one-shot: the author..."
+renders_with: [threejs, webgl-shaders]
+works_with_models: [claude-opus-5-5]
+kind: [music-video, lyric-video]
+demo_video: https://x.com/LuisBizarro/status/2104111432149164474
+maintainer_x: _mexicat
+notify_maintainer: false
+license: MIT
+stars_at_listing: 2723
+status: listed

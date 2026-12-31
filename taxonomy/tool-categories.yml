@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/taxonomy/tool-categories.json
+# Tool categories, and the aimv.gg Generators tab each one ranks on (apps, music, models or tools; tools when left out). The items with replaced_by at the end are retired ids. Each one forwards to replaced_by: write that id instead.
+- id: music-video-generator
+  name: Music video generator
+  section: apps
+- id: lyric-video
+  name: Lyric video
+  section: apps
+- id: video-platform
+  name: Video platform
+  section: apps
+- id: video-model
+  name: Video model
+  section: apps
+- id: image-generator
+  name: Image generator
+  section: tools
+- id: song-generator
+  name: Song generator
+  section: music
+- id: singing-voice
+  name: Singing voice
+  section: music
+- id: voice-conversion
+  name: Voice conversion
+  section: music
+- id: voice
+  name: Voice
+  section: music
+- id: audio-tools
+  name: Audio tools
+  section: tools
+- id: clip-search
+  name: Clip search
+  section: tools
+- id: editing
+  name: Editing
+  section: tools
+- id: upscaling
+  name: Upscaling
+  section: tools
+- id: captions
+  name: Captions
+  section: tools
+- id: transcription
+  name: Transcription
+  section: tools
+- id: utility
+  name: Utility
+  section: tools
+- id: 3d
+  name: 3D
+  section: tools
+- id: image-video-workflow
+  name: Image and video workflow
+  section: tools
+- id: api-platform
+  name: API platform
+  section: tools
+- id: artist-tools
+  name: Artist tools
+  section: tools
+- id: assistant
+  name: Assistant
+  section: tools
+- id: other
+  name: Other
+  section: tools
+- id: editor
+  replaced_by: editing
+- id: creator-tools
+  replaced_by: artist-tools

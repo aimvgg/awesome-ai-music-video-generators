@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: OpenArt
+url: https://openart.ai/features/ai-music-video-generator/
+category: [music-video-generator]
+why_sota: "OpenArt Director builds a music video from a track: beat cuts, a consistent artist, lip-synced vocals; has an MCP server."
+models: [seedance-2-5]
+modality: [music-video, text-to-video]
+demo_video: https://x.com/ZaraIrahh/status/2093568027451064759
+maker_x: openart_ai
+status: listed

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Blender
+slug: blender
+url: https://www.blender.org
+category: [3d]
+stub: true
+status: listed

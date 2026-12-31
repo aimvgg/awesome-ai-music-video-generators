@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: OiiOii
+url: https://oiioii.ai
+category: [music-video-generator]
+media:
+  logo: https://pbs.twimg.com/profile_images/2019688679233712128/DF_z-KmW_400x400.jpg
+why_sota: "AI music video feature: one song and one prompt to a finished video."
+models: [minimax-hailuo-3-max]
+modality: [music-video]
+demo_video: https://x.com/AIwithNatalia/status/2083817138981081199
+maker_x: OiiOii_AI
+status: listed

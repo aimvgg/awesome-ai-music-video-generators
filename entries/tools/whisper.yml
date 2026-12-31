@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Whisper
+slug: whisper
+url: https://github.com/openai/whisper
+category: [transcription]
+stub: true
+status: listed

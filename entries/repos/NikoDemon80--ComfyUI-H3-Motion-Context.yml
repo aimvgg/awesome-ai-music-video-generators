@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: NikoDemon80/ComfyUI-H3-Motion-Context
+name: ComfyUI H3 Motion Context
+what: toolkit
+summary: Chains MiniMax H3 clips in ComfyUI so motion and audio continue across joins.
+kind: [music-video]
+demo_video: https://x.com/alexfredo87/status/2086509099550736632
+notify_maintainer: false
+license: GPL-3.0
+stars_at_listing: 1227
+status: listed

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Midjourney
+url: https://www.midjourney.com
+category: [image-generator]
+media:
+  logo: https://avatars.githubusercontent.com/u/61396273?v=4
+why_sota: Image model used for reference frames and style; video model for motion.
+models: [minimax-hailuo-3, midjourney-image, grok-imagine, nano-banana-pro]
+modality: [image-to-video, text-to-video]
+demo_video: https://x.com/anabology/status/2103534482930491441
+maker_x: midjourney
+status: listed

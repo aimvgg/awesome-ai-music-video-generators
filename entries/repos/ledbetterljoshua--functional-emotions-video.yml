@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: ledbetterljoshua/functional-emotions-video
+name: functional-emotions-video
+what: template
+summary: Painted music video for a song about Anthropic's Functional Emotions paper, with a custom GPU brushstroke renderer.
+renders_with: [webgl-shaders, canvas]
+works_with_models: [claude-opus-5-5]
+kind: [music-video, lyric-video]
+demo_video: https://x.com/eudaemonea/status/2102610626321490404
+maintainer_x: eudaemonea
+notify_maintainer: false
+license: MIT
+stars_at_listing: 69
+status: listed

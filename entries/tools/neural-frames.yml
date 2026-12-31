@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Neural Frames
+url: https://www.neuralframes.com
+category: [music-video-generator]
+why_sota: "Audio-reactive: 8-stem analysis drives the visuals; Autopilot makes a song-length video in two clicks."
+models: [unknown]
+modality: [music-video]
+audio: separate
+maker_x: neuralframes
+status: listed

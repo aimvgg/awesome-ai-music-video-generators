@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIMV repo entry",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "const": "repo"
+    },
+    "repo": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+\\/[A-Za-z0-9_.-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "what": {
+      "type": "string",
+      "enum": [
+        "framework",
+        "skill",
+        "template",
+        "engine",
+        "toolkit",
+        "mcp"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 140
+    },
+    "renders_with": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      }
+    },
+    "works_with_models": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      }
+    },
+    "uses_tools": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      }
+    },
+    "kind": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      }
+    },
+    "demo_video": {
+      "type": "string",
+      "format": "uri"
+    },
+    "logo": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uri"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "treatment": {
+              "type": "string",
+              "enum": [
+                "float",
+                "chip",
+                "keep"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "maintainer_x": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_]{1,15}$"
+    },
+    "notify_maintainer": {
+      "default": false,
+      "type": "boolean"
+    },
+    "license": {
+      "type": "string"
+    },
+    "stars_at_listing": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "submitted_by": {
+      "type": "string"
+    },
+    "added": {
+      "type": "string"
+    },
+    "status": {
+      "default": "listed",
+      "type": "string",
+      "enum": [
+        "listed",
+        "sota-pick",
+        "earlier-sota",
+        "removed"
+      ]
+    }
+  },
+  "required": [
+    "type",
+    "repo",
+    "name",
+    "what",
+    "summary"
+  ],
+  "additionalProperties": false
+}

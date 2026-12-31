@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../schema/taxonomy/kinds.json
+# Video kinds. A video's kind lists 1 to 3 of these ids. The items with replaced_by at the end are retired ids. Each one forwards to replaced_by: write that id instead.
+- id: music-video
+  name: Music video
+- id: lyric-video
+  name: Lyric video
+- id: motion-graphics
+  name: Motion graphics
+- id: 3d-scene
+  name: 3D scene
+- id: demoscene
+  name: Demoscene
+- id: hype-edit
+  name: Hype edit / beat-synced edit
+- id: shot-for-shot-remake
+  name: Shot-for-shot remake
+- id: short-film
+  name: Short film / story
+- id: explainer
+  name: Explainer
+- id: footage-edit
+  name: Footage edit
+- id: product-promo
+  name: Product launch / promo
+- id: anime
+  replaced_by: music-video

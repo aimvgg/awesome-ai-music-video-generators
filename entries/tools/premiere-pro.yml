@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Adobe Premiere Pro
+slug: premiere-pro
+url: https://www.adobe.com/products/premiere.html
+category: [editing]
+stub: true
+status: listed

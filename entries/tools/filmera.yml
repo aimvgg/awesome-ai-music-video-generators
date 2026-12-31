@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Filmera
+slug: filmera
+url: https://www.filmera.ai
+category: [music-video-generator]
+stub: true
+status: listed

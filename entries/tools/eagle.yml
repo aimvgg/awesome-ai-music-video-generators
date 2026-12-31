@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Eagle
+slug: eagle
+url: https://eagle.cool
+category: [utility]
+stub: true
+status: listed

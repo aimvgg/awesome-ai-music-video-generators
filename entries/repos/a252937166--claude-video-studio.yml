@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: a252937166/claude-video-studio
+name: claude-video-studio
+what: skill
+summary: "Claude Code skill: make short videos (Douyin/TikTok) with Claude as a code-driven animator: pixel & flat styles, timed lyrics, beat..."
+renders_with: [hyperframes]
+works_with_models: [claude-opus-5-5]
+kind: [lyric-video, hype-edit, 3d-scene]
+notify_maintainer: false
+license: MIT
+stars_at_listing: 9
+status: listed

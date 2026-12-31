@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: remotion-dev/remotion
+name: Remotion
+what: framework
+summary: Videos as React components, rendered frame by frame; the base of most agent video skills.
+renders_with: [remotion]
+works_with_models: [claude-opus-5-5]
+kind: [motion-graphics, lyric-video, explainer]
+demo_video: https://x.com/tkz_aiart/status/2081340443070189690
+maintainer_x: Remotion
+notify_maintainer: false
+license: NOASSERTION
+stars_at_listing: 63904
+status: listed

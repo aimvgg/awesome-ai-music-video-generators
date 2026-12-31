@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../schema/taxonomy/audio-generators-special.json
+# Values for audio.tracks[].generator that are not a tool entry.
+- id: code
+  name: Code (engine not named)
+  note: Music synthesized in code. Name the engine (Web Audio, Tone.js, Strudel, Sonic Pi) when known.
+- id: human
+  name: Human-made
+- id: unknown
+  name: Unknown

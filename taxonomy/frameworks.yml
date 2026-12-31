@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../schema/taxonomy/frameworks.json
+# Code frameworks and renderers: made_with.frameworks. repo links the framework's own repo entry.
+- id: blender-python
+  name: Blender (Python)
+  repo: blender/blender
+- id: canvas
+  name: HTML Canvas
+- id: gsap
+  name: GSAP
+- id: hyperframes
+  name: HyperFrames
+  repo: heygen-com/hyperframes
+- id: javascript
+  name: JavaScript
+- id: manim
+  name: Manim
+- id: motion-canvas
+  name: Motion Canvas
+- id: p5-brush
+  name: p5.brush
+  repo: acamposuribe/p5.brush
+- id: p5js
+  name: p5.js
+  repo: processing/p5.js
+- id: playwright
+  name: Playwright
+  repo: microsoft/playwright
+- id: python
+  name: Python
+- id: remotion
+  name: Remotion
+  repo: remotion-dev/remotion
+- id: svg
+  name: SVG
+- id: threejs
+  name: three.js
+  repo: mrdoob/three.js
+- id: webgl-shaders
+  name: WebGL shaders

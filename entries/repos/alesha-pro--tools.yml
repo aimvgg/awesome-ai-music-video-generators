@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: alesha-pro/tools
+name: alesha-pro tools (lyric-music-video skill)
+what: skill
+summary: Local-inference tools and ComfyUI workflows, including a lyric-music-video agent skill.
+works_with_models: [claude-opus-5-5]
+kind: [lyric-video, music-video]
+demo_video: https://x.com/superalesha/status/2104953991620710703
+maintainer_x: superalesha
+notify_maintainer: false
+license: MIT
+stars_at_listing: 681
+status: listed

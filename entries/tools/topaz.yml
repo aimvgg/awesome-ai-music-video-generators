@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Topaz Video
+slug: topaz
+url: https://www.topazlabs.com
+category: [upscaling]
+stub: true
+status: listed

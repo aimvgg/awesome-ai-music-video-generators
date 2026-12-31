@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: VidMuse
+url: https://vidmuse.ai
+category: [music-video-generator]
+why_sota: "Planning-first agent: reference set, shot list and storyboard before generation."
+models: [unknown]
+modality: [music-video]
+status: listed

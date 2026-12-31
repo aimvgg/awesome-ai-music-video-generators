@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: calesthio/OpenMontage
+name: OpenMontage
+what: framework
+summary: "Agentic video production system: 12 pipelines and hundreds of skills that mix code-rendered scenes with generated media. Biggest star..."
+renders_with: [remotion, hyperframes, manim]
+kind: [music-video, explainer, product-promo]
+demo_video: https://x.com/calesthioailabs/status/2108051775181955545
+maintainer_x: calesthioailabs
+notify_maintainer: false
+license: AGPL-3.0
+stars_at_listing: 68004
+status: listed

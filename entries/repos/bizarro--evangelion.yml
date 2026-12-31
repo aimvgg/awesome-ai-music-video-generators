@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: bizarro/evangelion
+name: evangelion
+what: template
+summary: NERV-terminal music video made by cloning mexicat/pdoom-video and re-prompting. A clean example of remixing a single-video repo. license...
+renders_with: [threejs]
+works_with_models: [claude-opus-5-5]
+kind: [music-video]
+demo_video: https://x.com/LuisBizarro/status/2104111432149164474
+maintainer_x: LuisBizarro
+notify_maintainer: false
+license: NOASSERTION
+stars_at_listing: 31
+status: listed

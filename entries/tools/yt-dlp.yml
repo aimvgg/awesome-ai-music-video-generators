@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: yt-dlp
+slug: yt-dlp
+url: https://github.com/yt-dlp/yt-dlp
+category: [utility]
+stub: true
+status: listed

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: am-will/music-video-reimagined
+name: Music Video Reimagined
+what: skill
+summary: Claude skill that remakes a music video as a hand-painted Clawd cartoon, built on ClaudeAnimationBase.
+renders_with: [p5js, p5-brush]
+works_with_models: [claude-sonnet-5-5]
+kind: [music-video]
+demo_video: https://x.com/LLMJunky/status/2104659862663618566
+notify_maintainer: false
+license: NOASSERTION
+stars_at_listing: 0
+status: listed

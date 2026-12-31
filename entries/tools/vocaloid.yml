@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: VOCALOID
+url: https://www.vocaloid.com
+category: [singing-voice]
+summary: Singing voice synthesizer.
+models: [vocaloid]
+demo_video: https://x.com/chaotictransfem/status/2105011559756181620
+open_weights: false
+status: listed

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: EasyGens
+url: https://easygens.com
+category: [music-video-generator]
+models: [seedance-2-5, seedance-2-0]
+modality: [text-to-video, music-video]
+demo_video: https://x.com/Framer_X/status/2093001366922744183
+status: listed

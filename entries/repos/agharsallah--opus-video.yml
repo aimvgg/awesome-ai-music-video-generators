@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: agharsallah/opus-video
+name: opus-video
+what: skill
+summary: license NOASSERTION (custom or unrecognized).
+kind: [hype-edit]
+demo_video: https://x.com/leo_xiaolei/status/2108741181312299392
+notify_maintainer: false
+license: NOASSERTION
+stars_at_listing: 41
+status: listed

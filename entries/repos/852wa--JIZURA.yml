@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: 852wa/JIZURA
+name: JIZURA
+what: toolkit
+summary: Browser app that builds a typographic lyric video from lyrics and a song.
+works_with_models: [claude-opus-5-5]
+kind: [lyric-video]
+demo_video: https://x.com/MiraMusic_AI/status/2104016022982590743
+maintainer_x: 8co28
+notify_maintainer: false
+license: MIT
+stars_at_listing: 1871
+status: listed

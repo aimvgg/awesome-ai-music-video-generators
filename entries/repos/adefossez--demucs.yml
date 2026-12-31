@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: adefossez/demucs
+name: Demucs
+what: toolkit
+summary: Music source separation (vocals, drums, bass); used to drive visuals from separate stems.
+renders_with: [python]
+works_with_models: [claude-opus-5-5]
+kind: [music-video]
+demo_video: https://x.com/maxescu/status/2106395987996536913
+notify_maintainer: false
+license: MIT
+stars_at_listing: 3336
+status: listed

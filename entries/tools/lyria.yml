@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Lyria (Google DeepMind)
+url: https://deepmind.google/models/lyria/
+category: [song-generator]
+summary: Google DeepMind music model.
+models: [lyria-3]
+demo_video: https://x.com/maxescu/status/2096581674293137894
+maker_x: GoogleDeepMind
+open_weights: false
+status: listed

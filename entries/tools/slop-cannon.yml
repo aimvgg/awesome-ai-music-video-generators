@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Slop Cannon
+url: https://slop.cc
+category: [music-video-generator]
+tagline: GET IN THE CANNON!
+pricing: paid
+why_sota: "Song in, full 2K music video out: timed scene plan, per-scene rerolls, lip sync, word-timed captions; MCP, API and CLI for agents."
+models: [minimax-hailuo-3]
+modality: [music-video]
+max_length_s: 1800
+max_resolution: 2K
+audio: separate
+api: true
+gallery_url: https://sloptoberfest.slop.cc
+demo_video: https://x.com/boneGPT/status/2085858110409670778
+maker_x: boneGPT
+notes: 8 credits per finished second (about $13.33 per minute); packs from $10. Model from the live capability manifest, 2026-10-13.
+status: listed

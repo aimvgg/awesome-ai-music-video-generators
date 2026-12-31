@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: JohnHeibel/PDoomVideo
+name: PDoomVideo
+what: template
+summary: "The video that started the Opus 5.5 music video wave: nine watercolor chapters starring Clawd, built by parallel subagents. Song..."
+renders_with: [p5js]
+works_with_models: [claude-opus-5-5]
+kind: [music-video]
+demo_video: https://x.com/donaldjewkes/status/2102801274173587569
+maintainer_x: other__reality
+notify_maintainer: false
+stars_at_listing: 2082
+status: listed

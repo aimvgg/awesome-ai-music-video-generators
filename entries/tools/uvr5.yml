@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Ultimate Vocal Remover
+slug: uvr5
+url: https://github.com/Anjok07/ultimatevocalremovergui
+category: [audio-tools]
+stub: true
+status: listed

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: talsiach/take-one
+name: take-one
+what: skill
+summary: "Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review..."
+renders_with: [svg]
+kind: [music-video, motion-graphics, product-promo]
+demo_video: https://x.com/Talsiach/status/2109926871727014029
+maintainer_x: Talsiach
+notify_maintainer: false
+license: MIT
+stars_at_listing: 48
+status: listed

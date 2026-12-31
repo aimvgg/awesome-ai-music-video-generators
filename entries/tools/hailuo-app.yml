@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Hailuo
+url: https://hailuoai.video
+category: [video-model]
+why_sota: MiniMax H3 video model in its own app.
+models: [minimax-hailuo-3, midjourney-image, nano-banana-pro]
+modality: [text-to-video, image-to-video]
+demo_video: https://x.com/ai_artworkgen/status/2083955876403040551
+maker_x: Hailuo_AI
+status: listed

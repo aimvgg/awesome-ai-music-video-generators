@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: FrostNovaOrg/world-execute-web
+name: world.execute (me) ; web player
+what: template
+summary: Web player for a code-generated fan music video of a Mili song, rendered live in WebGL2 by code Opus 5.5 wrote.
+renders_with: [threejs, webgl-shaders]
+works_with_models: [claude-opus-5-5]
+kind: [music-video, lyric-video]
+notify_maintainer: false
+license: AGPL-3.0
+stars_at_listing: 34
+status: listed

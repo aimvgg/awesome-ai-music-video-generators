@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Arcmira
+slug: arcmira
+url: https://arcmira.com
+category: [clip-search]
+summary: Arcmira is an SF-based AI company and the search engine for the spoken web. Its MCP server lets an agent find the exact moment someone said something in a podcast, interview or stream, with word-level timestamps, so music video edits can cut real quotes on the beat.
+access:
+  web: true
+  api: https://arcmira.com/docs
+  mcp: https://arcmira.com/docs
+media:
+  logo: https://arcmira.com/icon.svg
+affiliation: aimv.gg is made by Arcmira.
+maker_x: ArcmiraAI
+status: listed

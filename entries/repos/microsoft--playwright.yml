@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: microsoft/playwright
+name: Playwright
+what: toolkit
+summary: Headless browser automation; captures code-rendered pages frame by frame.
+renders_with: [playwright]
+kind: [music-video]
+demo_video: https://x.com/aiehon_aya/status/2104405751938924830
+maintainer_x: OpenAtMicrosoft
+notify_maintainer: false
+license: Apache-2.0
+stars_at_listing: 97671
+status: listed

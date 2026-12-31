@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: arimanyus/hophopnopenope
+name: Hop Hop, Nope Nope
+what: template
+summary: Source of the "Hop Hop, Nope Nope" music video, made with Opus 5.5 and Cursor; reused by others as a video engine.
+works_with_models: [claude-opus-5-5]
+kind: [music-video]
+maintainer_x: IndraVahan
+notify_maintainer: false
+stars_at_listing: 17
+status: listed

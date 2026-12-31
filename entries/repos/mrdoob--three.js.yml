@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: mrdoob/three.js
+name: three.js
+what: framework
+summary: JavaScript 3D library (WebGL and WebGPU) used for 3D and audio-reactive music videos.
+renders_with: [threejs, webgl-shaders]
+works_with_models: [claude-fable-5-5, claude-opus-5-5]
+kind: [3d-scene, music-video]
+demo_video: https://x.com/ChrisGPT/status/2109570757579649086
+maintainer_x: threejs
+notify_maintainer: false
+license: MIT
+stars_at_listing: 116368
+status: listed

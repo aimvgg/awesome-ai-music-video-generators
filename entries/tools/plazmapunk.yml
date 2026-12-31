@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Plazmapunk
+url: https://www.plazmapunk.com
+category: [music-video-generator]
+why_sota: Syncs to beat, instruments and lyrics; per-scene prompts across a whole song.
+models: [unknown]
+modality: [music-video]
+maker_x: AdaLab_ai
+status: listed

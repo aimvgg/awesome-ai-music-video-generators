@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Pika
+url: https://pika.art
+category: [video-model]
+models: [unknown]
+modality: [text-to-video, image-to-video]
+demo_video: https://x.com/kellyeld/status/2100177457358016606
+maker_x: pika_labs
+status: listed

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: FFmpeg
+slug: ffmpeg
+url: https://ffmpeg.org
+category: [utility]
+stub: true
+status: listed

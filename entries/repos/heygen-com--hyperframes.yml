@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: heygen-com/hyperframes
+name: HyperFrames
+what: framework
+summary: HTML, CSS and GSAP compositions rendered to video, with agent skills from HeyGen.
+renders_with: [hyperframes, gsap]
+works_with_models: [claude-opus-5-5]
+kind: [motion-graphics, music-video]
+demo_video: https://x.com/takamasa045/status/2103791907801620931
+maintainer_x: HeyGen
+notify_maintainer: false
+license: Apache-2.0
+stars_at_listing: 62903
+status: listed

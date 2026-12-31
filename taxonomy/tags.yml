@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../schema/taxonomy/tags.json
+# Tags a video may use, up to 5. uncertain marks an entry with inferred or unknown fields and does not count.
+- id: uncertain
+  name: At least one field is inferred or unknown
+- id: ai-themed
+  name: About AI
+- id: original-song
+  name: A new song made for the video
+- id: parody
+  name: Parody or satire
+- id: beat-sync
+  name: Cuts and motion land on the beat
+- id: one-prompt
+  name: Made from a single prompt
+- id: cover-song
+  name: A cover of an existing song
+- id: kinetic-typography
+  name: Animated lyrics or words carry the video
+- id: lip-sync
+  name: Mouths move to the vocals
+- id: long-agent-run
+  name: An agent ran for hours
+- id: mascot
+  name: Stars a mascot (Clawd and others)
+- id: clawd
+  name: Stars Clawd, the Claude Code mascot
+- id: vertical
+  name: Made for 9:16
+- id: anime-style
+  name: Anime look
+- id: cartoon
+  name: Cartoon look
+- id: retro
+  name: Retro look (VHS, 8-bit, old web)
+- id: multi-agent
+  name: Several agents or subagents split the work
+- id: real-time
+  name: Rendered live in the browser
+- id: sloptoberfest
+  name: Sloptoberfest 2026 entry
+- id: watercolor
+  name: Painted watercolor look
+- id: documentary
+  name: Documentary or history
+- id: pixel-art
+  name: Pixel art
+- id: paper-craft
+  name: Paper or collage look
+- id: remix
+  name: A remix

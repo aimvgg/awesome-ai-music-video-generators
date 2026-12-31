@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: MiniMax Music
+url: https://www.minimax.io/audio
+category: [song-generator]
+summary: MiniMax song model with vocals.
+models: [minimax-music-3]
+demo_video: https://x.com/aymducking/status/2104119156958216432
+maker_x: MiniMax_AI
+open_weights: false
+status: listed

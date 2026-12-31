@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: gustavomenani/editing-gameplay-montages
+name: editing-gameplay-montages
+what: skill
+summary: "Skill open source do Claude Code que transforma clipes de Valorant/FPS e uma música num edit no beat para TikTok: kills no beat, slow..."
+works_with_models: [claude-opus-5-5]
+kind: [hype-edit, footage-edit]
+demo_video: https://x.com/luucasdev_/status/2109495226708726097
+notify_maintainer: false
+license: NOASSERTION
+stars_at_listing: 54
+status: listed

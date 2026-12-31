@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Kaiber
+url: https://www.kaiber.ai
+category: [music-video-generator]
+why_sota: Beat Sync cuts visuals to the beat; Music Video Sequence (2026-10-12) reads song structure for 30 s to 4 min videos.
+models: [unknown]
+modality: [music-video, editing]
+audio: separate
+maker_x: KaiberAI
+status: listed

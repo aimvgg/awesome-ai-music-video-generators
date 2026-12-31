@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: ComfyUI
+slug: comfyui
+url: https://github.com/comfyanonymous/ComfyUI
+category: [image-video-workflow]
+stub: true
+status: listed

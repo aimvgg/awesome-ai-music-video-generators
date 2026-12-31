@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: YuE
+url: https://github.com/multimodal-art-projection/YuE
+category: [song-generator]
+summary: Open lyrics-to-song model (YuE2) with zero-shot covers; runs locally.
+models: [yue2]
+demo_video: https://x.com/Michaelzsguo/status/2108759419995422977
+open_weights: true
+repo: multimodal-art-projection/YuE
+status: listed

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Demucs
+slug: demucs
+url: https://github.com/facebookresearch/demucs
+category: [audio-tools]
+stub: true
+status: listed

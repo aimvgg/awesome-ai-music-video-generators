@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/repo.json
+type: repo
+repo: Leonxlnx/cinetic
+name: cinetic
+what: skill
+summary: Same author posted "One More Prompt", an Opus 5.5 music video where everything is code...
+renders_with: [remotion, svg, hyperframes]
+works_with_models: [claude-opus-5-5]
+kind: [motion-graphics, product-promo]
+demo_video: https://x.com/LexnLin/status/2109779693792883178
+maintainer_x: LexnLin
+notify_maintainer: false
+license: MIT
+stars_at_listing: 197
+status: listed

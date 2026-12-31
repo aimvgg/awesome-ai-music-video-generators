@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/tool.json
+type: tool
+name: Audacity
+slug: audacity
+url: https://www.audacityteam.org
+category: [audio-tools]
+stub: true
+status: listed
