@@ -188,7 +188,6 @@
 - id: grok-5
   name: Grok 5
   org: xAI
-  url: https://spacexsi.com/news/grok-5
   org_url: https://x.ai
   kind: language
   released: 2026-12-31
