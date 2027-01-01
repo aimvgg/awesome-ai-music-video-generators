@@ -185,6 +185,13 @@
   org: xAI
   org_url: https://x.ai
   kind: language
+- id: grok-5
+  name: Grok 5
+  org: xAI
+  url: https://spacexsi.com/news/grok-5
+  org_url: https://x.ai
+  kind: language
+  released: 2026-12-31
 - id: kling
   name: Kling (version not stated)
   tool: kling-app
